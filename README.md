@@ -2,6 +2,8 @@
 
 An interactive educational tool for learning how prompt engineering and inference tuning work in large language models, with hands-on experiments using Google's Gemini API.
 
+Learn how prompt engineering and inference tuning work — and how they differ from real fine-tuning.
+
 ## 📋 Overview
 
 This playground demonstrates the difference between **prompt engineering**, **inference tuning**, and **real fine-tuning** through an interactive web interface. It allows users to experiment with different model parameters and system instructions to understand how they affect AI responses.
